@@ -1,0 +1,45 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!**/.env.example
+frontend/.env.local
+
+# Local databases and runtime data
+data/*.db
+data/*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+
+# Raw Windows evidence and telemetry
+*.evtx
+evidence/windows/
+*.log
+*-dump.json
+*-hunt-results
+security-hunt-results
+hunt-results
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

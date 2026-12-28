@@ -1,0 +1,47 @@
+[
+  {
+    "Event": {
+      "System": {
+        "Provider_attributes": {
+          "Name": "Microsoft-Windows-Sysmon"
+        },
+        "EventID": 1,
+        "EventRecordID": 1001,
+        "Channel": "Microsoft-Windows-Sysmon/Operational",
+        "Computer": "LAB-HOST",
+        "TimeCreated_attributes": {
+          "SystemTime": "2026-01-01T12:00:00.000000Z"
+        }
+      },
+      "EventData": {
+        "UtcTime": "2026-01-01 12:00:00.000",
+        "User": "LAB-HOST\\lab-user",
+        "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "CommandLine": "powershell.exe -NoProfile -EncodedCommand <redacted-base64>",
+        "ParentImage": "C:\\Windows\\System32\\cmd.exe"
+      }
+    }
+  },
+  {
+    "Event": {
+      "System": {
+        "Provider_attributes": {
+          "Name": "Microsoft-Windows-Security-Auditing"
+        },
+        "EventID": 4732,
+        "EventRecordID": 2001,
+        "Channel": "Security",
+        "Computer": "LAB-HOST",
+        "TimeCreated_attributes": {
+          "SystemTime": "2026-01-01T12:05:00.000000Z"
+        }
+      },
+      "EventData": {
+        "SubjectUserName": "SYSTEM",
+        "TargetUserName": "Administrators",
+        "TargetSid": "S-1-5-32-544",
+        "MemberSid": "S-1-5-21-0000000000-0000000000-0000000000-1001"
+      }
+    }
+  }
+]
